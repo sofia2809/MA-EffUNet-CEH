@@ -1,0 +1,13 @@
+# Tested with Python 3.11.9 on Windows, NVIDIA GTX 1650.
+# For CUDA builds of PyTorch, install torch/torchvision first from https://pytorch.org
+# (for example: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121)
+torch==2.5.1
+torchvision==0.20.1
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+matplotlib
+pillow
+jupyter
